@@ -17,5 +17,12 @@
     "abort": {
       "already_configured": "This Trimlight account is already configured."
     }
+  },
+  "entity": {
+    "sensor": {
+      "current_effect": {
+        "name": "Current effect"
+      }
+    }
   }
 }
